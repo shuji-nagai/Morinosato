@@ -198,14 +198,14 @@ header.open .hd nav{display:flex}.hd nav a{justify-items:start;grid-template-col
 .dir .lbl{color:var(--sage)}
 .dir h2{margin-bottom:0}
 .dir p{color:#C9CDC0;font-size:15px;margin:0 0 18px}
-.dir .sign{display:grid;grid-template-columns:200px minmax(0,1fr);gap:36px;align-items:center;margin-top:48px;padding-top:40px;border-top:1px solid rgba(255,255,255,.16)}
-.dir .sign .pic{aspect-ratio:4/5;background:#3A4534}
+.dir .sign{display:grid;grid-template-columns:minmax(0,1fr) 200px;gap:36px;align-items:center;margin-top:48px;padding-top:40px;border-top:1px solid rgba(255,255,255,.16)}
+.dir .sign .pic{order:1;aspect-ratio:4/5;background:#3A4534}
 .dir .sign span,.dir .sign b,.dir .sign i{display:block}
 .dir .sign span{font-size:12px;letter-spacing:.3em;color:var(--sage)}
 .dir .sign b{font-weight:300;font-size:32px;letter-spacing:.2em;line-height:1.5;white-space:nowrap}
 .dir .sign i{font-family:var(--en);font-style:normal;font-size:12px;letter-spacing:.3em;color:var(--sage)}
 .dir .sign .career{font-size:14px;letter-spacing:.1em;color:#EDEEE8;margin:16px 0 0}
-@media(max-width:900px){.dir{padding:100px 0}.dir .w{grid-template-columns:1fr;gap:40px}.dir .sign{grid-template-columns:minmax(0,140px) minmax(0,1fr);gap:22px}.dir .sign b{font-size:26px;letter-spacing:.12em}}
+@media(max-width:900px){.dir{padding:100px 0}.dir .w{grid-template-columns:1fr;gap:40px}.dir .sign{grid-template-columns:minmax(0,1fr) minmax(0,140px);gap:22px}.dir .sign b{font-size:26px;letter-spacing:.12em}}
 </style>
 <section class="dir" id="director"><div class="w">
 <div class="rv">
